@@ -31,3 +31,47 @@ Command: pip install pyspark
 ## Question 1
 ### TF-IDF
 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.1c1.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.1c2.JPG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.1o.JPG)
+
+### TF-IDF with lemmatization
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.2c1.JPG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.2c2o.JPG)
+
+### TF-IDF with ngrams - bigrams
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.3c.JPG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/1.3o.JPG)
+
+
+## Question 2
+### TF-IDF
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1c.JPG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1o.JPG)
+
+### TF-IDF with lemmatization
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2c.JPG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2o.JPG)
+
+### TF-IDF with ngrams - bigrams
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c1.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c2.JPG)
+
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3o.JPG)
