@@ -55,23 +55,23 @@ Output:
 ## Question 2
 ### TF-IDF
 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1c.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1c.png)
 
 Output: 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1o.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1o.png)
 
 ### TF-IDF with lemmatization
 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2c.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2c.png)
 
 Output: 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2o.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.2o.png)
 
 ### TF-IDF with ngrams - bigrams
 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c1.JPG)
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c2.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c1.png)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3c2.png)
 
 
 Output: 
-![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3o.JPG)
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.3o.png)
