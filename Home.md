@@ -53,6 +53,14 @@ Output:
 
 
 ## Question 2
+
+### TWord2Vec to find the synonyms
+
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/word2vec1.PNG)
+
+Output: 
+![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/word2vec2.PNG)
+
 ### TF-IDF
 
 ![](https://github.com/saxena-anshit/ICP5/blob/master/ICP5/2.1c.png)
